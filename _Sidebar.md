@@ -1,0 +1,13 @@
+## WEEK 1 📆:
+- [Introduction, SVG and D3](https://github.com/JuulVrasdonk/Front-end-data/wiki/Introduction,-SVG-and-D3)
+- [Recap: Block Tech & JavaScript Refresh](https://github.com/JuulVrasdonk/functional-programming/wiki/Recap:-Block-Tech-&-JavaScript-Refresh)
+- [Functional Programming + Wiki/Readme](https://github.com/JuulVrasdonk/functional-programming/wiki/Functional-Programming---Wiki-Readme)
+- [Cleaning & Chaining livecoding](https://github.com/JuulVrasdonk/functional-programming/wiki/Cleaning-&-Chaining-livecoding)
+- [Terminal deep dive / Feedback](https://github.com/JuulVrasdonk/functional-programming/wiki/Terminal-deep-dive---Feedback)
+
+## WEEK 2 📆:
+- [Recap Week 1 + Documentation](https://github.com/JuulVrasdonk/functional-programming/wiki/Recap-Week-1---Documentation)
+- [API's & Async](https://github.com/JuulVrasdonk/functional-programming/wiki/API's-&-Async)
+- [Feedback sessions #1](https://github.com/JuulVrasdonk/functional-programming/wiki/Feedback-sessions-%231)
+- [Feedback sessions #2](https://github.com/JuulVrasdonk/functional-programming/wiki/Feedback-sessions-%232)
+- [Assessment](https://github.com/JuulVrasdonk/functional-programming/wiki/Assessment)

@@ -1,5 +1,5 @@
 ## WEEK 1 📆:
-- [Introduction, SVG and D3](https://github.com/JuulVrasdonk/Front-end-data/wiki/Introduction-SVG)
+- [Introduction, SVG and D3](https://github.com/JuulVrasdonk/Front-end-data/wiki/Introduction,-SVG-and-D3)
 - [Introduction + Livecoding w/ D3](https://github.com/JuulVrasdonk/Front-end-data/wiki/Introduction-+-Livecoding-w/-D3)
 - [D3 Scales + Build tools 101](https://github.com/JuulVrasdonk/Front-end-data/wiki/Build-tools-101)
 - [D3 Transitions](https://github.com/JuulVrasdonk/Front-end-data/wiki/In-depth-D3)
